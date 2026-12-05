@@ -40,9 +40,9 @@ CONFIG = {
     ],
     # Empty URL = button is drawn but not linked.
     "links": [
-        ("Email", "gmail", ""), ("LinkedIn", None, ""), ("LeetCode", "leetcode", ""),
-        ("CodeChef", "codechef", ""), ("GfG", "geeksforgeeks", ""), ("HackerRank", "hackerrank", ""),
-        ("YouTube", "youtube", ""),
+        ("Email", "gmail", "mailto:sainivedh273@gmail.com"), ("LinkedIn", "linkedin", "https://www.linkedin.com/in/sainivedhh/"), ("LeetCode", "leetcode", "https://leetcode.com/u/sainivedh/"),
+        ("CodeChef", "codechef", "https://www.codechef.com/users/sainivedhh"), ("GfG", "geeksforgeeks", "https://www.geeksforgeeks.org/profile/sainivedh"), ("HackerRank", "hackerrank", "https://www.hackerrank.com/profile/sainivedhh"),
+        ("YouTube", "youtube", "https://www.youtube.com/@VibeBird./"),
     ],
 }
 RINGS = [
