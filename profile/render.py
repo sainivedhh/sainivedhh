@@ -17,11 +17,11 @@ CONFIG = {
     "roles": ["Cyber Security Student", "Red Hat Certified System Administrator", "Security Tool Builder", "Creator of VibeBird"],
     "location": "Chennai, India",
     "college": "B.Tech CSE (Cyber Security), Amrita, 2023-2027",
-    "learning": "Learning: C++, Python, Linux",
+    "learning": "Learning: Go, Zing, Typescript",
     "chat": [
         ("Who are you?", "Sai Nivedh, final-year cyber security student."),
         ("What do you build?", "Security tools: scanners, triage and detection."),
-        ("What are you learning?", "Going deeper into C++, Python and Linux."),
+        ("What are you learning?", "Going deeper into Go and Typescript."),
         ("Anything outside code?", "VibeBird, my lyrics channel: 1.6M+ YouTube subs."),
     ],
     # (name, line 1, line 2, language, tech icon slugs)
