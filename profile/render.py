@@ -33,10 +33,10 @@ CONFIG = {
     ],
     # (platform, slug, handle, solved, goal). Put real handles and counts here; None shows a placeholder.
     "coding": [
-        ("LeetCode", "leetcode", None, None, 500),
-        ("CodeChef", "codechef", None, None, 300),
-        ("GeeksforGeeks", "geeksforgeeks", None, None, 300),
-        ("HackerRank", "hackerrank", None, None, 200),
+        ("LeetCode", "leetcode", "sainivedh", 0, 500),
+        ("CodeChef", "codechef", "sainivedhh", 0, 300),
+        ("GeeksforGeeks", "geeksforgeeks", "sainivedh", 0, 300),
+        ("HackerRank", "hackerrank", "sainivedhh", 0, 200),
     ],
     # Empty URL = button is drawn but not linked.
     "links": [
